@@ -77,4 +77,4 @@ I'm always interested in learning, collaborating, and building meaningful projec
 
 ### 📊 My GitHub Metrics
 
-![GitHub Metrics](./metrics.svg)
+![GitHub Metrics](https://raw.githubusercontent.com/tanujlowanshi2006/tanujlowanshi2006/main/metrics.svg)
