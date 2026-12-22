@@ -65,3 +65,12 @@ A civic-tech platform that helps citizens report local civic issues, track compl
 I'm always interested in learning, collaborating, and building meaningful projects.
 
 **Thanks for visiting my profile!** ⭐
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tanujlowanshi2006&show_icons=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tanujlowanshi2006&layout=compact&theme=transparent)
+
+### 📈 Contribution Graph
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tanujlowanshi2006&theme=github-compact)](https://github.com/tanujlowanshi2006)
