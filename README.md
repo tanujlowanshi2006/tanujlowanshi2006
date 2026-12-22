@@ -74,3 +74,7 @@ I'm always interested in learning, collaborating, and building meaningful projec
 ### 📈 Contribution Graph
 
 ![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tanujlowanshi2006&theme=github-compact)
+
+### 📊 My GitHub Metrics
+
+![GitHub Metrics](./metrics.svg)
