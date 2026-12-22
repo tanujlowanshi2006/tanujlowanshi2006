@@ -73,4 +73,4 @@ I'm always interested in learning, collaborating, and building meaningful projec
 
 ### 📈 Contribution Graph
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tanujlowanshi2006&theme=github-compact)](https://github.com/tanujlowanshi2006)
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tanujlowanshi2006&theme=github-compact)
