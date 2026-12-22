@@ -69,7 +69,7 @@ I'm always interested in learning, collaborating, and building meaningful projec
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tanujlowanshi2006&show_icons=true&theme=transparent)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tanujlowanshi2006&layout=compact&theme=transparent)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tanujlowanshi2006&layout=compact&theme=transparent&langs_count=6)
 
 ### 📈 Contribution Graph
 
